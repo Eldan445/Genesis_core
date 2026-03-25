@@ -1,0 +1,14 @@
+genesis_core/
+├── core/                # System logic (sentinel, healer, vault)
+│   ├── sentinel.py
+│   ├── healer.py
+│   └── vault.py
+├── logs/                # Proof of Genesis at work
+│   └── healing_history.json
+├── tests/               # Intentionally broken files for demos
+│   └── target_app.py
+├── .env.example         # Template for others to use their API keys
+├── .gitignore           # Keep your secrets safe!
+├── requirements.txt     # Dependency list
+├── main.py              # Entry point
+└── README.md            # The "Face" of Genesis

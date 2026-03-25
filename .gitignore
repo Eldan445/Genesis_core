@@ -1,0 +1,11 @@
+# Secrets & Environment
+.env
+__pycache__/
+*.py[cod]
+
+# Genesis internal logs (optional to ignore, or keep to show proof)
+# logs/
+
+# Virtual Environments
+venv/
+core/Lib/
